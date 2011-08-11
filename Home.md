@@ -5,11 +5,11 @@ So this is the story behind the creation of the first cut of this application, s
 
 ## Getting Started ##
 Here's where we keep links to other essential areas of the project's management for quick reference.
-* Link 1
-* Link 2
-* Link 3
-* Link 4
-* Link 5
 
+1. [[Installation Guide]]
+1. [[Motivators and Content]]
+1. [[Ideas to Make Things Happen]]
+1. [[Product Feedback]]
+ 
 ## Project Narrative ##
 *The story so far*: the second iteration of the data model has been hashed out. The good news is that with some additional design and thought, we were able to take our two table design and condense it into one plus additional supporting look up tables. Visit the links in the previous section "Getting Started" for additional assistance with installing and setting up the environment to host the project code.
