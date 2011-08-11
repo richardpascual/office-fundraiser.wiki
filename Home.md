@@ -8,7 +8,7 @@ Here's where we keep links to other essential areas of the project's management 
 
 1. [[Installation Guide]]
 1. [[Motivators and Content]]
-1. [[Ideas to Make Things Happen]]
+1. [[Fundraising Ideas]]
 1. [[Product Feedback]]
  
 ## Project Narrative ##
