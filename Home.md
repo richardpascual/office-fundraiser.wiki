@@ -1,1 +1,4 @@
-Welcome to the office-fundraiser wiki!
+Welcome to the office-fundraiser wiki! This project offers a database schema and front-end intranet application for use in internal company networks so that volunteers can manage simple fundraising drives and events. This project is written on *Oracle 11gR2 XE Beta*, a freely available database platform with a relatively small footprint. It can be installed on a server or on a individual's workstation (with adequate administrator or super user privileges). Other users access the portal page and online fundraising pledge form through an internal URL address accessible within a company's network.
+
+## Project Background ##
+So this is the story behind the creation of the first cut of this application, some of the ideas that fueled its initial form and eventually a list of future enhancements and expansions that will guide the development of the product once it completes its first release cycle. 
