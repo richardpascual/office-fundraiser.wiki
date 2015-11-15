@@ -7,7 +7,7 @@ So this is the story behind the creation of the first cut of this application, s
 Here's where we keep links to other essential areas of the project's management for quick reference.
 
 1. [[Installation Guide]]
-1. [[Motivators and Content]]
+1. [[Developer Guide]]
 1. [[Fundraising Ideas]]
 1. [[Product Feedback]]
  
